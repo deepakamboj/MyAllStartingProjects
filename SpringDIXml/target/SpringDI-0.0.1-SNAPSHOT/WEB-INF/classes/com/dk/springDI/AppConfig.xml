@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans 
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Define a bean and inject a primitive value -->
+    <bean id="helloWorld" class="com.dk.springDI.HelloWorld">
+        <property name="message" value="Spring Setter Injection Example!" />
+    </bean>
+
+</beans>

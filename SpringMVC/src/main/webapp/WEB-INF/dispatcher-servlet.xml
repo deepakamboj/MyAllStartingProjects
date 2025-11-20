@@ -1,0 +1,32 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans 
+           http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context 
+           http://www.springframework.org/schema/context/spring-context.xsd">
+
+	<!-- Enable Component Scanning -->
+    <context:component-scan base-package="com.dk"/>
+
+	<bean
+		class="org.springframework.web.servlet.view.InternalResourceViewResolver">
+		<property name="prefix" value="/WEB-INF/views/" />
+		<property name="suffix" value=".jsp" />
+	</bean>
+
+	<!-- <bean id="helloController" class="com.dk.dispatchController.HelloController" 
+		/> -->
+</beans>
+
+<!-- <context:component-scan> in Spring- line number 7 and 8
+The <context:component-scan> tag in a Spring XML configuration file is used to enable component scanning in a specified package. 
+It tells Spring to automatically detect and register beans (Spring-managed components) without requiring explicit <bean> definitions.
+Purpose
+1.Automatically detects and registers beans annotated with Spring stereotypes in your package(com.dk) and sub package under it, such as:
+@Component
+@Service
+@Repository
+@Controller
+2.Reduces manual configuration in XML by allowing Spring to scan for annotated classes. -->

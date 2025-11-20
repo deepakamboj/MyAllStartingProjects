@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-mapping>
+<class name="com.dk.oneToMany.Vendor" table="vendor">
+
+<id name="vendorId" column="vendid" />
+<property name="vendorName" column="vendname" length="10"/>
+
+<set name="children" cascade="all" >
+
+<key column="foreignvenid" />
+<one-to-many class="com.dk.oneToMany.Customer" />
+
+</set>
+
+</class>
+</hibernate-mapping>
